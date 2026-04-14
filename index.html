@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate 3D Car Explosion | Premium Scroll Experience</title>
+    <meta name="description" content="A high-performance cinematic 3D scroll animation featuring an exploded view of a sports car. Built with Three.js and GSAP.">
+    
+    <!-- Google Fonts: Inter & Outfit for premium look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Outfit:wght@300;600;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1 class="loader-logo">VARDHAN<span>MOTORS</span></h1>
+            <div class="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <p id="loading-text">CALIBRATING MECHANICAL SYSTEMS... <span id="progress-percent">0%</span></p>
+        </div>
+    </div>
+
+    <!-- Background Canvas for Three.js -->
+    <canvas id="webgl"></canvas>
+
+    <!-- Scroll Sections -->
+    <main id="scroll-content">
+        <!-- Section 1: Hero -->
+        <section class="section hero" id="hero">
+            <div class="content">
+                <h2 class="sub-title">PRECISION ENGINEERING</h2>
+                <h1 class="glitch-text" data-text="THE FUTURE">THE FUTURE</h1>
+                <p class="description">Experience the pinnacle of automotive design. Scroll to deconstruct the masterpiece.</p>
+                <div class="scroll-indicator">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <span>SCROLL TO EXPLODE</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Decomposition -->
+        <section class="section" id="exploded-view">
+            <div class="content floating-card">
+                <div class="glass-container">
+                    <h2>MECHANICAL DECONSTRUCTION</h2>
+                    <p>Every component is a masterpiece of fluid dynamics and lightweight structural integrity. 1,400 individual parts working in perfect harmony.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Detailed Parts -->
+        <section class="section" id="details">
+            <div class="content grid-layout">
+                <div class="grid-item glass-container" data-part="engine">
+                    <h3>V12 POWERHOUSE</h3>
+                    <p>6.5L Naturally Aspirated engine, delivering 800 HP with surgical precision.</p>
+                </div>
+                <div class="grid-item glass-container" data-part="aerodynamics">
+                    <h3>ACTIVE AERO</h3>
+                    <p>Variable geometries that adapt to the wind in real-time.</p>
+                </div>
+                <div class="grid-item glass-container" data-part="braking">
+                    <h3>CERAMIC BRAKES</h3>
+                    <p>Thermal-resistant carbon-ceramic discs for unmatched stopping power.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Reassemble -->
+        <section class="section" id="reassemble">
+            <div class="content">
+                <div class="glass-container full-width">
+                    <h2>TOTAL SYNERGY</h2>
+                    <p>The parts are nothing without the whole. Witness the perfect reassembly of performance.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Footer -->
+        <footer class="section footer" id="footer">
+            <div class="content">
+                <h1>REDEFINING MOTION.</h1>
+                <div class="footer-links">
+                    <a href="#">TECH SPECS</a>
+                    <a href="#">CONFIGURATOR</a>
+                    <a href="#">RESERVE NOW</a>
+                </div>
+                <p class="copyright">© 2026 VARDHAN MOTORS. ALL RIGHTS RESERVED.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts: Using Modern ESM with ImportMap -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+                "gsap": "https://cdn.skypack.dev/gsap",
+                "gsap/ScrollTrigger": "https://cdn.skypack.dev/gsap/ScrollTrigger"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
